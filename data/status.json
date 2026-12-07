@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "collectedAt": "2026-12-06T21:00:50Z",
+  "collectedAt": "2026-12-07T02:44:20Z",
   "monitoredBranch": "main",
   "repositories": [
     {
@@ -1149,26 +1149,35 @@
           "latestRun": {
             "status": "completed",
             "conclusion": "success",
-            "runId": 47651133471,
-            "runNumber": 178,
+            "runId": 47701113674,
+            "runNumber": 179,
             "runAttempt": 1,
-            "runUrl": "https://github.com/athmetry/athmetry-system-status/actions/runs/47651133471",
-            "commitSha": "81d1f014f1af89c99fbdbcac97bb263748b3f83a",
-            "commitMessage": "chore(status): update pipeline status data (2026-12-06T03:38:04Z)",
+            "runUrl": "https://github.com/athmetry/athmetry-system-status/actions/runs/47701113674",
+            "commitSha": "ea8908abf37dbe34e2200f990b670eeb12dca8fe",
+            "commitMessage": "chore(status): update pipeline status data (2026-12-06T12:46:51Z)",
             "commitAuthor": "athmetry-status-bot",
-            "startedAt": "2026-12-06T12:46:17Z",
-            "completedAt": "2026-12-06T12:46:56Z",
+            "startedAt": "2026-12-06T21:00:21Z",
+            "completedAt": "2026-12-06T21:00:53Z",
             "jobs": [
               {
                 "name": "Collect pipeline status",
                 "status": "completed",
                 "conclusion": "success",
-                "started_at": "2026-12-06T12:46:19Z",
-                "completed_at": "2026-12-06T12:46:55Z"
+                "started_at": "2026-12-06T21:00:23Z",
+                "completed_at": "2026-12-06T21:00:52Z"
               }
             ]
           },
           "history": [
+            {
+              "runNumber": 179,
+              "status": "completed",
+              "conclusion": "success",
+              "commitSha": "ea8908abf37dbe34e2200f990b670eeb12dca8fe",
+              "startedAt": "2026-12-06T21:00:21Z",
+              "completedAt": "2026-12-06T21:00:53Z",
+              "runUrl": "https://github.com/athmetry/athmetry-system-status/actions/runs/47701113674"
+            },
             {
               "runNumber": 178,
               "status": "completed",
@@ -1204,15 +1213,6 @@
               "startedAt": "2026-12-05T16:00:00Z",
               "completedAt": "2026-12-05T16:00:36Z",
               "runUrl": "https://github.com/athmetry/athmetry-system-status/actions/runs/47539398608"
-            },
-            {
-              "runNumber": 174,
-              "status": "completed",
-              "conclusion": "success",
-              "commitSha": "9e90e2b7bb0a1d79f2ffa107d3a3d9efaab025fa",
-              "startedAt": "2026-12-05T06:50:08Z",
-              "completedAt": "2026-12-05T06:50:42Z",
-              "runUrl": "https://github.com/athmetry/athmetry-system-status/actions/runs/47490972267"
             }
           ]
         },
@@ -1228,33 +1228,42 @@
           "latestRun": {
             "status": "completed",
             "conclusion": "success",
-            "runId": 47651196974,
-            "runNumber": 244,
+            "runId": 47701180470,
+            "runNumber": 245,
             "runAttempt": 1,
-            "runUrl": "https://github.com/athmetry/athmetry-system-status/actions/runs/47651196974",
-            "commitSha": "ea8908abf37dbe34e2200f990b670eeb12dca8fe",
-            "commitMessage": "chore(status): update pipeline status data (2026-12-06T12:46:51Z)",
+            "runUrl": "https://github.com/athmetry/athmetry-system-status/actions/runs/47701180470",
+            "commitSha": "8988777eb6b16963261fce8d007d9d25ae012295",
+            "commitMessage": "chore(status): update pipeline status data (2026-12-06T21:00:50Z)",
             "commitAuthor": "athmetry-status-bot",
-            "startedAt": "2026-12-06T12:46:58Z",
-            "completedAt": "2026-12-06T12:47:21Z",
+            "startedAt": "2026-12-06T21:00:57Z",
+            "completedAt": "2026-12-06T21:01:20Z",
             "jobs": [
               {
                 "name": "Verify deployment gate",
                 "status": "completed",
                 "conclusion": "success",
-                "started_at": "2026-12-06T12:47:01Z",
-                "completed_at": "2026-12-06T12:47:07Z"
+                "started_at": "2026-12-06T21:00:59Z",
+                "completed_at": "2026-12-06T21:01:03Z"
               },
               {
                 "name": "Deploy static site to GitHub Pages",
                 "status": "completed",
                 "conclusion": "success",
-                "started_at": "2026-12-06T12:47:09Z",
-                "completed_at": "2026-12-06T12:47:20Z"
+                "started_at": "2026-12-06T21:01:06Z",
+                "completed_at": "2026-12-06T21:01:20Z"
               }
             ]
           },
           "history": [
+            {
+              "runNumber": 245,
+              "status": "completed",
+              "conclusion": "success",
+              "commitSha": "8988777eb6b16963261fce8d007d9d25ae012295",
+              "startedAt": "2026-12-06T21:00:57Z",
+              "completedAt": "2026-12-06T21:01:20Z",
+              "runUrl": "https://github.com/athmetry/athmetry-system-status/actions/runs/47701180470"
+            },
             {
               "runNumber": 244,
               "status": "completed",
@@ -1290,15 +1299,6 @@
               "startedAt": "2026-12-05T16:00:40Z",
               "completedAt": "2026-12-05T16:01:06Z",
               "runUrl": "https://github.com/athmetry/athmetry-system-status/actions/runs/47539474415"
-            },
-            {
-              "runNumber": 240,
-              "status": "completed",
-              "conclusion": "success",
-              "commitSha": "29aa5de1ef62d8a867220bb2f33716c73ae70329",
-              "startedAt": "2026-12-05T06:50:44Z",
-              "completedAt": "2026-12-05T06:51:08Z",
-              "runUrl": "https://github.com/athmetry/athmetry-system-status/actions/runs/47491025256"
             }
           ]
         },
